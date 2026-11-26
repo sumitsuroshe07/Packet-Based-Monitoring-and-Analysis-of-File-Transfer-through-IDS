@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">IDS</string>
+    <string-array name="sex">
+        <item>Male</item>
+        <item>Female</item>
+    </string-array>
+</resources>

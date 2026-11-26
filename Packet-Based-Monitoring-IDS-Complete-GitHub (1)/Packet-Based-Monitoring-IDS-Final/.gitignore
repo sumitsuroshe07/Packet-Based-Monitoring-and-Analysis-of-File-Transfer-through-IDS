@@ -1,0 +1,25 @@
+# Android / Gradle
+.gradle/
+**/build/
+.idea/
+*.iml
+local.properties
+captures/
+
+# Local secrets and environment files
+.env
+.env.*
+!.env.example
+*.keystore
+*.jks
+GCMRegId.txt
+
+# Runtime data and logs
+error_log
+**/uploads/*
+!**/uploads/.gitkeep
+*.log
+
+# OS/editor files
+.DS_Store
+Thumbs.db
